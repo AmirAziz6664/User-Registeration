@@ -1,0 +1,78 @@
+/* =========================
+   LOGIN RESPONSIVE DESIGN
+   ========================= */
+
+/* 🔹 Tablet (768px and below) */
+@media (max-width: 768px) {
+
+    .glass-card {
+        width: 90%;
+        padding: 25px;
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .input-box input {
+        font-size: 14px;
+    }
+
+    .signup-btn,
+    .google-btn,
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+
+
+/* 🔹 Mobile (480px and below) */
+@media (max-width: 480px) {
+
+    .glass-card {
+        width: 100%;
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .input-box {
+        margin: 10px 0;
+    }
+
+    .input-box input {
+        font-size: 13px;
+    }
+
+    .signup-btn,
+    .google-btn,
+    button {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .google-btn img {
+        width: 18px;
+        height: 18px;
+    }
+
+    a {
+        font-size: 13px;
+        display: block;
+        margin-top: 10px;
+    }
+}
+
+
+/* 🔹 Large Screens (Laptop) */
+@media (min-width: 1024px) {
+
+    .glass-card {
+        width: 400px;
+    }
+}

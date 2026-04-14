@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FullDB</title>
+
+        <link rel="stylesheet" href="./fulldb.css">
+
+        <!-- SweetAlert -->
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+     <!-- FIREBASE is now connected -->
+        <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-analytics.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-firestore.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-auth.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-storage.js"></script>
+
+
+
+
+
+        <!-- country code input cdn -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/18.1.1/css/intlTelInput.css"/>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/18.1.1/js/intlTelInput.min.js"></script>
+</head>
+<body>
+
+
+    <div class="container">
+
+        <h1>
+            Full Database
+        </h1>
+
+        <input id="name" type="text"  placeholder="Enter Your Full Name">
+        <input id="fatherName" type="text"  placeholder="Enter Your Father Name">
+        <input id="age" type="number"  placeholder="Enter Your Age">
+        <input id="phone" type="tel" placeholder="Enter phone number" maxlength="15">
+        <input id="cnic" type="text" placeholder="Enter CNIC with dashes (12345-1234567-1)" maxlength="15">
+        <input id="address" type="text"  placeholder="Enter Your Address">
+        <button onclick="getData()">Get Data</button>
+
+
+    </div>
+      
+
+
+    <script src="./api.js"></script>
+    <script src="./fulldb.js"></script>
+    
+</body>
+</html>

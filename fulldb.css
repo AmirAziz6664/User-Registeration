@@ -1,0 +1,96 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1f2937, #0f172a);
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 700px;
+    padding: 35px;
+    border-radius: 16px;
+    background: rgba(17, 24, 39, 0.95);
+    box-shadow: 0 10px 40px rgba(0, 255, 200, 0.08);
+    border: 1px solid rgba(0, 255, 200, 0.15);
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+/* TITLE */
+.container h1 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #00ffc8;
+    letter-spacing: 1px;
+}
+
+/* INPUTS */
+.container input {
+    width: 100%;
+    padding: 14px 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #0b1220;
+    color: white;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+/* FOCUS EFFECT */
+.container input:focus {
+    border-color: #00ffc8;
+    box-shadow: 0 0 12px rgba(0, 255, 200, 0.2);
+}
+
+/* BUTTON */
+.container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+    background: linear-gradient(135deg, #00ffc8, #00bfa6);
+    color: #0f172a;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.container button:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
+}
+
+/* OPTIONAL SMALL ANIMATION */
+.container {
+    animation: fadeIn 0.5s ease;
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
